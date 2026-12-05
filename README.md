@@ -17,6 +17,7 @@
 |---|---|
 | [**LLMKube**](https://github.com/defilantech/LLMKube)<br><sub>Kubernetes operator for LLM inference · Go</sub> | Added `spec.swapDelay` to model pools. A request for a model that isn't loaded now waits before unloading the idle one, so clients that probe every model with short timeouts no longer trigger swaps that nobody is waiting for (the cause of a user's router 499s). Designed with the maintainer in the issue, then shipped in [v0.11.0](https://github.com/defilantech/LLMKube/releases/tag/v0.11.0). [#2637](https://github.com/defilantech/LLMKube/pull/2637) |
 | [**SpiceDB**](https://github.com/authzed/spicedb)<br><sub>Zanzibar-style authorization database · Go</sub> | Fixed a server-wide crash on Postgres, CockroachDB and MySQL: when a `ReadRelationships` client disconnected and its query then timed out, the iterator yielded after the consumer had stopped and Go panicked. Regression test included. [#3521](https://github.com/authzed/spicedb/pull/3521) |
+| [**txtai**](https://github.com/neuml/txtai)<br><sub>AI framework for semantic search and LLM workflows · Python</sub> | Moved txtai's MCP server from fastapi-mcp to FastMCP (Streamable HTTP), forwarding the caller's bearer token so agent tool calls respect the API's authorization. Kept coverage at the project's required 100%. [#1763](https://github.com/neuml/txtai/pull/1763) |
 
 <details>
 <summary><b>In review</b> (live status)</summary>
@@ -24,7 +25,6 @@
 | PR | |
 |---|---|
 | LLMKube [#2638](https://github.com/defilantech/LLMKube/pull/2638): namespace-scoped install, with per-namespace RBAC and webhooks | ![](https://img.shields.io/github/pulls/detail/state/defilantech/LLMKube/2638?label=&style=flat-square) |
-| txtai [#1763](https://github.com/neuml/txtai/pull/1763): move the MCP server to FastMCP (Streamable HTTP) and forward the caller's bearer token | ![](https://img.shields.io/github/pulls/detail/state/neuml/txtai/1763?label=&style=flat-square) |
 | SpiceDB [#3559](https://github.com/authzed/spicedb/pull/3559): record query errors dropped after a client leaves on the trace span | ![](https://img.shields.io/github/pulls/detail/state/authzed/spicedb/3559?label=&style=flat-square) |
 | PipeCD [#7660](https://github.com/pipe-cd/pipecd/pull/7660): Live State page crash when a deploy target disappears | ![](https://img.shields.io/github/pulls/detail/state/pipe-cd/pipecd/7660?label=&style=flat-square) |
 | lakeFS [#10620](https://github.com/treeverse/lakeFS/pull/10620): `log --stop-at` with a path filter walked past the stop commit | ![](https://img.shields.io/github/pulls/detail/state/treeverse/lakeFS/10620?label=&style=flat-square) |
