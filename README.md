@@ -1,4 +1,4 @@
-<a href="https://adhikbuilds.github.io"><img src="./pet.svg" width="480" alt="a tiny pixel cat pops up and says: hi, i'm adhik. i keep LLM gateways up at 3am. kubernetes, CI and AI infra."></a>
+<a href="https://adhikbuilds.github.io"><img src="./pet.svg" width="480" alt="pixel night scene: a cat on a server rack at 3am says hi, i am adhik, prod is up."></a>
 
 platform and AI infra engineer at SeedlingLabs. i run LLM gateways and kubernetes in production, and fix things upstream in the tools i depend on.
 
