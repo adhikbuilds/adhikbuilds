@@ -1,15 +1,15 @@
-<h2>Adhik Agarwal</h2>
+<a href="https://adhikbuilds.github.io"><img src="./pet.svg" width="480" alt="pixel night scene: a cat on a server rack at 3am says hi, i am adhik, prod is up."></a>
 
-<p>
-  <b>Platform and AI infrastructure engineer.</b> I run LLM gateways, Kubernetes and CI/CD in production at
-  SeedlingLabs, and I fix things upstream in the infrastructure I depend on.
-</p>
+platform and AI infra engineer at SeedlingLabs. i run LLM gateways and kubernetes in production, and fix things upstream in the tools i depend on.
 
-<p>
-  <a href="https://adhikbuilds.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-adhikbuilds.github.io-1f6feb?style=flat-square"></a>
-  <a href="https://www.credly.com/badges/f2c916f8-d1a1-48b5-b230-e42e7ab3898d"><img alt="Claude Certified Architect" src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-d97757?style=flat-square"></a>
-  <img alt="Location" src="https://img.shields.io/badge/Bengaluru-open_to_roles-2ea043?style=flat-square">
-</p>
+**shipped lately:** merged into [LLMKube](https://github.com/defilantech/LLMKube/pull/2637), [SpiceDB](https://github.com/authzed/spicedb/pull/3521) and [txtai's MCP server](https://github.com/neuml/txtai/pull/1763). [all my merged upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3Aadhikbuilds+is%3Amerged+-user%3Aadhikbuilds)
+
+**say hi:** [portfolio](https://adhikbuilds.github.io) · adhikagarwal16@gmail.com · open to platform, infra and AI engineering roles
+
+<details>
+<summary><b>more about me</b>: upstream work, what i do at work, projects, stack</summary>
+
+
 
 ### Merged upstream
 
@@ -61,11 +61,9 @@ Platform engineer at SeedlingLabs since July 2025 (intern, then full-time): an A
 | **Languages** | Go · Python · TypeScript |
 | **Data** | PostgreSQL / PostGIS · row-level security · Redis |
 
+</details>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adhikbuilds/adhikbuilds/output/snake-dark.svg">
   <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/adhikbuilds/adhikbuilds/output/snake.svg">
 </picture>
-
----
-
-**B.E., BITS Pilani (2026)** · **Open to platform, infrastructure and AI engineering roles.** Email **adhikagarwal16@gmail.com**.
